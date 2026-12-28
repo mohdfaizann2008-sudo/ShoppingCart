@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Classic White T-Shirt",
+    "price": 799,
+    "category": "Clothing",
+    "type": "Casual Wear",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=500&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Black Hoodie",
+    "price": 1499,
+    "category": "Clothing",
+    "type": "Winter Wear",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Slim Fit Jeans",
+    "price": 1799,
+    "category": "Clothing",
+    "type": "Denim Wear",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=500&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Nike Sneakers",
+    "price": 2999,
+    "category": "Footwear",
+    "type": "Sports Shoes",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=500&q=80"
+  },
+  {
+    "id": 5,
+    "name": "White Casual Shoes",
+    "price": 1999,
+    "category": "Footwear",
+    "type": "Casual Shoes",
+    "image": "https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Classic Black Shoes",
+    "price": 2499,
+    "category": "Footwear",
+    "type": "Formal Shoes",
+    "image": "https://images.unsplash.com/photo-1614252369475-531eba835eb1?w=500&q=80"
+  },
+  {
+    "id": 7,
+    "name": "Titan Analog Watch",
+    "price": 3499,
+    "category": "Watches",
+    "type": "Analog Watch",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80"
+  },
+  {
+    "id": 8,
+    "name": "Silver Metal Watch",
+    "price": 2799,
+    "category": "Watches",
+    "type": "Metal Strap Watch",
+    "image": "https://images.unsplash.com/photo-1524805444758-089113d48a6d?w=500&q=80"
+  },
+  {
+    "id": 9,
+    "name": "Luxury Black Watch",
+    "price": 4999,
+    "category": "Watches",
+    "type": "Luxury Watch",
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=500&q=80"
+  },
+  {
+    "id": 10,
+    "name": "Black Sunglasses",
+    "price": 999,
+    "category": "Accessories",
+    "type": "Eyewear",
+    "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=500&q=80"
+  },
+  {
+    "id": 11,
+    "name": "Leather Wallet",
+    "price": 799,
+    "category": "Accessories",
+    "type": "Wallet",
+    "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500&q=80"
+  },
+  {
+    "id": 12,
+    "name": "Leather Belt",
+    "price": 699,
+    "category": "Accessories",
+    "type": "Belt",
+    "image": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=500&q=80"
+  },
+  {
+    "id": 13,
+    "name": "Fresh Perfume",
+    "price": 1299,
+    "category": "Fragrances",
+    "type": "Fresh Fragrance",
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=500&q=80"
+  },
+  {
+    "id": 14,
+    "name": "Luxury Oud Perfume",
+    "price": 2499,
+    "category": "Fragrances",
+    "type": "Oud Fragrance",
+    "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=500&q=80"
+  },
+  {
+    "id": 15,
+    "name": "Classic Men's Perfume",
+    "price": 1799,
+    "category": "Fragrances",
+    "type": "Classic Fragrance",
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=500&q=80"
+  },
+  {
+    "id": 16,
+    "name": "Wireless Bluetooth Headphones",
+    "price": 2499,
+    "category": "Electronics",
+    "type": "Audio",
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&q=80"
+  },
+  {
+    "id": 17,
+    "name": "Smartphone",
+    "price": 24999,
+    "category": "Electronics",
+    "type": "Mobile Phone",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=500&q=80"
+  },
+  {
+    "id": 18,
+    "name": "Digital Camera",
+    "price": 32999,
+    "category": "Electronics",
+    "type": "Camera",
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=500&q=80"
+  }
+]
